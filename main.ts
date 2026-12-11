@@ -1,7 +1,7 @@
 import { Lexer,Token } from "./lexer";
 import { Parser,node } from "./parser";
 import { Evaluator } from "./evaluator";
-import { topDownPrintTree } from "../treeView";
+import { topDownPrintTree } from "./treeView";
 
 const lexer = new Lexer();
 const parser = new Parser();
