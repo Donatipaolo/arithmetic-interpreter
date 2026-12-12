@@ -49,10 +49,6 @@ float divide(float a, float b){
     return a/b;
 }
 
-//Return the first element
-float self(float a, float b){
-    return a;
-}
 
 op_t getOp(char op){
     switch(op){
@@ -66,5 +62,5 @@ op_t getOp(char op){
             return divide;
     }
 
-    return self;
+    return sum; //not possible
 }

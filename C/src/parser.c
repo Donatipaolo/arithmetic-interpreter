@@ -150,9 +150,9 @@ void printNode(Node* node, const char* prefix, int isLast) {
             break;
     }
 
-    for(int i = 0; i < node->n_childs; i++) {
+    for(size_t i = 0; i < node->n_childs; i++) {
 
-        int last = (i == node->n_childs - 1);
+        size_t last = (i == node->n_childs - 1);
 
         char newPrefix[1024];
 
