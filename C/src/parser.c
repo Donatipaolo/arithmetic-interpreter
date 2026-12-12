@@ -93,28 +93,28 @@ Node* parse(Tokens* tokens){
     return node;
 }
 
-    Tokens* lowerPriorityOperator(Tokens* head){
-        
-        if(head == nullpointer)
-            return nullpointer;
+Tokens* lowerPriorityOperator(Tokens* head){
+    
+    if(head == nullpointer)
+        return nullpointer;
 
-        Tokens* min = nullpointer;
-        Tokens* current = head;
-        while(current != nullpointer){
-            if(current->value.type == OPERATOR){
-                if(
-                    min == nullpointer ||
-                    getPriority(min->value.value.text[0]) >=
-                    getPriority(current->value.value.text[0])
-                )
-                    min = current;
-            }
-
-            current = current->next;
+    Tokens* min = nullpointer;
+    Tokens* current = head;
+    while(current != nullpointer){
+        if(current->value.type == OPERATOR){
+            if(
+                min == nullpointer ||
+                getPriority(min->value.value.text[0]) >=
+                getPriority(current->value.value.text[0])
+            )
+                min = current;
         }
 
-        return min;
+        current = current->next;
     }
+
+    return min;
+}
 
 int getPriority(char op){
     if(op == '+' || op == '-')
