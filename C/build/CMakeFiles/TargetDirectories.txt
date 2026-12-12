@@ -1,3 +1,0 @@
-C:/Users/Paolo/Documents/code/c/arithmetic_interpreter/build/CMakeFiles/interpreter.dir
-C:/Users/Paolo/Documents/code/c/arithmetic_interpreter/build/CMakeFiles/edit_cache.dir
-C:/Users/Paolo/Documents/code/c/arithmetic_interpreter/build/CMakeFiles/rebuild_cache.dir
