@@ -157,10 +157,8 @@ void printToken(Token* token,char* tabs){
 
         char newTabs[oldLen + 2];
 
-        strcpy_s(newTabs, oldLen + 1, tabs);
-
-        newTabs[oldLen] = '\t';
-        newTabs[oldLen + 1] = '\0';
+        //work just for windows : strcpy_s(newTabs, oldLen + 1, tabs);
+        snprintf(newTabs,oldLen+2,"%s\t",tabs);
 
         printTokens(token->value.childs, newTabs);
     }
@@ -175,6 +173,8 @@ char* TypeToString(Types type){
             return "OPERATOR";
         case BRACKETS:
             return "BRACKETS";
+        case INVALID:
+            return "INVALID";
     }
     return "INVALID";
 }

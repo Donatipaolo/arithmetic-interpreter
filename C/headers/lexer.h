@@ -3,6 +3,7 @@
 
 #include "./types.h"
 #include <stdio.h>
+#include <string.h>
 
 Tokens* lex(char expr[],int start,ssize_t len);
 Types parseType(char c);
