@@ -6,6 +6,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <math.h>
+#include <time.h>
 
 typedef enum {
     OUTPUT_EXPRESSION,
@@ -16,6 +17,8 @@ typedef enum {
 
 
 int main(int argc, char *argv[]) {
+
+    time_t startTime = time(NULL);
 
     OutputMode mode = OUTPUT_EXPRESSION;
     char *expr = NULL;
@@ -90,6 +93,7 @@ int main(int argc, char *argv[]) {
 
     // Always print expression and result
     printf("\nResult: %f\n", value);
+    printf("Executed for: %lld\n",time(NULL) - startTime);
 
     return 0;
 }

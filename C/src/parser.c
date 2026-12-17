@@ -126,6 +126,11 @@ int getPriority(char op){
 
 void printNode(Node* node, const char* prefix, int isLast) {
 
+    if (node == NULL) {
+        printf("%sNULL NODE\n", prefix);
+        return;
+    }  
+
     printf("%s", prefix);
 
     if (strlen(prefix) > 0) {
